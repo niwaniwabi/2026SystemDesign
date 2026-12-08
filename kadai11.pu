@@ -1,0 +1,32 @@
+@startuml
+left to right direction
+package elcampus{
+    usecase "keijiban" as f1
+    usecase "jugyofolder" as f2
+    usecase "message" as f3
+    usecase "universalpasport&etc" as f4
+}
+
+package universalpasoport{
+    usecase "risyutoroku" as f5
+    usecase "seisekikanren" as f6
+    usecase "sirabasusyokai" as f7
+}
+:student: -->f1: check
+:student: -->f2: check&DL&etc
+:student: -->f3: responce
+:student: -->f4: go
+:student: -->f5: toroku
+:student: -->f6: check&simulate
+:student: -->f7: check
+
+
+f1 <--:teacher: : add
+f2 <--:teacher: : add
+f3 <--:teacher: : send&responce
+f4 <--:teacher: : go
+f5 <--:teacher: : check
+f6 <--:teacher: : check
+f7 <--:teacher: : syuusei
+
+@enduml
